@@ -1,0 +1,33 @@
+# ===== 依赖库（体积过大，不入库）=====
+_asr_libs/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== 音视频原始素材（体积过大，不入库）=====
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.aac
+*.mp4
+*.mov
+*.mkv
+*.avi
+
+# ===== 临时文件与本地缓存 =====
+Temp/
+.screenshots/
+.workbuddy/
+.claude/
+*.tmp
+*.log
+*.zip
+*.7z
+
+# ===== 系统文件 =====
+Thumbs.db
+Desktop.ini
+.DS_Store
